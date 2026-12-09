@@ -667,7 +667,7 @@ Paper:
 DOI10.1109/AVSS69871.2026.11814869
 
 Conference:
-<Conference Website>
+https://www.avss2026.org/
 
 Code:
 https://github.com/shahbaziit77/Crowd-Counting-AVSS-2026
