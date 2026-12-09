@@ -7,7 +7,7 @@
 **A Density Regression Refiner Framework with Pyramidal Feature Fusion Networks for Crowd Counting**  
 Shahbaz Ahmad, Prithwijit Guha  
 Adavanced Visual and Signal-Based Systems (AVSS) 2026  
-Department of Electronics and Electrical Engineering, Indian Institute of Technology Guwahati, India 
+Department of Electronics and Electrical Engineering, Indian Institute of Technology Guwahati, North Guwahati, India 
 
 This repository provides the source code for our **lightweight crowd-counting framework: Density regression refiner framework** based on density-map regression. The framework combines a **pretrained lightweight backbone, attention-based feature refinement**, **pyramidal multi-scale feature fusion**, and a lightweight **density regression head** to estimate crowd density maps and corresponding crowd counts.
 The implementation includes:  
