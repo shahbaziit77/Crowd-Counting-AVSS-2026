@@ -627,8 +627,8 @@ For maximum reproducibility, version-pinned dependencies are recommended.
 Experiments were performed using:<br>
 GPU       : NVIDIA A100 80GB PCIe GPU<br>
 CPU       : Intel Core i5<br>
-CUDA      : CUDA version: 13.2<br>
-PyTorch   : PyTorch 2.5.1<br>
+CUDA      : cuDNN version: 13.2<br>
+PyTorch   : PyTorch 2.5.0<br>
 Python    : Python 3.10.6<br>
 OS        : Ubuntu 22.04 LTS  
 
@@ -671,7 +671,7 @@ Code:
 https://github.com/shahbaziit77/Crowd-Counting-AVSS-2026
 
 ## 25. License  
-This repository is released under the <LICENSE NAME> License.
+This repository is released under the MIT License.
 
 Please see
 
