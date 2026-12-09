@@ -660,14 +660,12 @@ If you use this repository, model, or implementation in your research, please ci
   doi       = {DOI10.1109/AVSS69871.2026.11814869}<br>
 }
 
-Please replace this entry with the official bibliographic information after publication.
-
 ## 24. Paper
 Paper:
 DOI10.1109/AVSS69871.2026.11814869
 
 Conference:
-https://www.avss2026.org/
+https://www.avss2026.org
 
 Code:
 https://github.com/shahbaziit77/Crowd-Counting-AVSS-2026
