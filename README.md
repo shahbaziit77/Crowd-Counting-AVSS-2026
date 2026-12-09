@@ -651,13 +651,13 @@ For improved reproducibility, explicitly fix random seeds for Python, NumPy, and
 
 ## 23. Citation  
 If you use this repository, model, or implementation in your research, please cite our paper:<br>
-@inproceedings{ahmad2026lightweight,<br>
-  title     = {A Density Regression Refiner Framework with Pyramidal Feature Fusion Networks for Crowd Counting},<br>
-  author    = {Ahmad, Shahbaz and Guha, Prithwijit},<br>
-  booktitle = {22nd International Conference on Adavanced Visual and Signal-Based Systems (AVSS)},<br>
-  year      = {2026},<br>
-  pages     = {<Pages>},<br>
-  doi       = {DOI10.1109/AVSS69871.2026.11814869}<br>
+@inproceedings{ahmad2026density,<br>
+  title={A Density Regression Refiner Framework with Pyramidal Feature Fusion Networks for Crowd Counting},<br>
+  author={Ahmad, Shahbaz and Guha, Prithwijit},<br>
+  booktitle={2026 International Conference on Advanced Visual and Signal-Based Systems (AVSS)},<br>
+  pages={1--6},<br>
+  year={2026},<br>
+  organization={IEEE}
 }
 
 ## 24. Paper
